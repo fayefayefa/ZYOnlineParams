@@ -1,0 +1,16 @@
+{
+    "name": "OnlineParam.Sample",
+    "rootNamespace": "",
+    "references": [
+        "GUID:360ba5a23e5854379bcc2087e21c43cd"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
